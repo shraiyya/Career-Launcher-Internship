@@ -1,53 +1,54 @@
-# Career-Launcher-Internship
+# Financial data science internship
 
-![Image](https://expertsystem.com/wp-content/uploads/2017/03/machine-learning-definition.jpeg) 
+A historical internship notebook series exploring stock data, regression, classification, portfolio analysis, and clustering.
 
----
+## Project scope
 
+The original study uses Hindustan Unilever and other historical market data. Results describe coursework, not live forecasts or investment performance.
 
-**Artificial Intelligence and Machine learning** are one of the fastest growing fields in the world today.Machine Learning means machines should be able to learn and adapt through experience .The Machine Learning Internship offered by Career Launcher was a **8 week** long internship consisting of 7 modules.
-The data science problem was a a real life financial world issue related to stocks.The students could choose an industry which was related to discipline or any industry of their liking. On doing so, stock data of a company belonging to the industry chosen had to be downloaded as a csv file.The stock which I used was Hindustan Unilever (HUL).
+## Repository guide
 
----
+- [Crude_Oil.zip](Crude_Oil.zip)
+- [Large_Cap.zip](Large_Cap.zip)
+- [Mid_Cap.zip](Mid_Cap.zip)
+- [Nifty50.zip](Nifty50.zip)
+- [Small_Cap.zip](Small_Cap.zip)
+- [Week 1](Week%201)
+- [Week 2](Week%202)
+- [Week 3](Week%203)
+- [Week 4](Week%204)
+- [Week 5](Week%205)
+- [Week 6](Week%206)
+- [career launcher letter.pdf](career%20launcher%20letter.pdf)
+- [datasets](datasets)
 
+## Technical design
 
-The modules were as follows:
-- **Module 1- Data Exploration Using Pandas**
+The notebook loads data, prepares features, fits models, and inspects evaluation outputs. Processing runs in the notebook kernel.
 
- The tasks include ploting the daily volumes of a given stock ,comparing the percentage stem plot to it,documenting your analysis of the relationship between volume and daily percentage change , finding VWAP etc.
- 
-- **Module 2- Plotting in Financial Markets**
+## Technology
 
-The tasks included analysing the correlation between daily returns of any 5 stocks of your liking,stem plots to see daily change,the use of bollinger bands etc.
+Python, pandas, NumPy, scikit-learn, matplotlib, seaborn.
 
-- **Module 3- Regression - Beta Calculation**
+## Setup and usage
 
-The tasks included ploting the appropriate trade calls for the given stock data by useing 21 day and 34 day moving averages to get the appropriate predictions for the calls, CAPM calculations,beta calculation,comparing the given stock with gold prices etc.
+Weekly notebooks depend on source CSVs and outputs from earlier modules. Replace Colab /content paths with local paths and run modules in sequence.
 
-- **Module 4- Algo Trading using Classification**
+Start with [Week 1/module1.ipynb](Week%201/module1.ipynb).
 
-The tasks included creation of the call column,training the model using various machine learning classifiers,plotting the cummalative returns in percent etc.
+Use an isolated Python environment and Jupyter. Inspect imports, install the selected notebook dependencies, then run cells in order. A fully pinned historical environment is not supplied.
 
-- **Module 5- Modern Portfolio Theory**
+## Results and limitations
 
-The tasks included making a portfolio using 4 different stocks ,calculation of the volatility and mean expected annual return,preparing  a scatter plot for differing weights of the individual stocks etc.
+The original study uses Hindustan Unilever and other historical market data. Results describe coursework, not live forecasts or investment performance.
 
-- **Module 6- Clustering for Diverse portfolio analysis**
+## Next improvements
 
-The tasks included making a portfolio using 30 different stocks ,calculation of the volatility, using K Means clustering to classify each data point into a specific group etc.
+- Record a reproducible environment and verification steps for the selected artifact.
+- Keep historical results distinct from newly measured outcomes.
 
-- **Module 7- Internship Report Finalization**
+## Attribution and reuse
 
- Created a final internship report on  the work done.
+This repository preserves historical coursework or project material. Third-party datasets, course material, and libraries retain their original terms. No new project-wide license is asserted.
 
----
-
-1. Jupyter notebook was used to write and execute python code, display the output and display visualization plot.
-
-2.  Programming was done in Python and there was usage of machine learning libraries from Scikit-Learn (e.g., Pandas, Matplotlib, Seaborn etc). 
-
-![Image](https://static.wixstatic.com/media/f71762_80ecd389973b4a14a3fcb55936e1c7e6~mv2.png/v1/fit/w_560,h_315,al_c,q_80/file.png)
-
-3.  Implementation of machine learning algorithms for Regression and Classification took place.
-
-For more information,click [here](https://www.careerlauncher.com/machine-learning/internship/)
+[Historical project notes](HISTORICAL_README.md) retain the earlier description and credits.
